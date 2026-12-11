@@ -205,7 +205,7 @@ The project generates:
 
 ## 👨‍💻 Author
 
-**Adarsh B M**
+**Adarsha B M**
 
 GitHub: https://github.com/adarshbm07
 
